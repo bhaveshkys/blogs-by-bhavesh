@@ -1,0 +1,148 @@
+{
+  "data": [
+    {
+      "id": 11,
+      "documentId": "bberm0p0rlk8vqmicqfxjew6",
+      "title": "Creating a WhatsApp Wordle Bot with Node.js and Baileys",
+      "description": "whatsapp bot without using official and *paid* whatsapp api.",
+      "slug": "creating-a-whats-app-wordle-bot-with-node-js-and-baileys",
+      "createdAt": "2025-07-30T18:45:28.275Z",
+      "updatedAt": "2025-08-05T19:10:03.181Z",
+      "publishedAt": "2025-08-05T19:10:03.296Z",
+      "cover": {
+        "id": 9,
+        "documentId": "u5m6xzd1modwjlcqce1qzc4o",
+        "name": "what-s-inside-a-black-hole",
+        "alternativeText": "An image uploaded to Strapi called what-s-inside-a-black-hole",
+        "caption": "what-s-inside-a-black-hole",
+        "width": 800,
+        "height": 466,
+        "formats": {
+          "small": {
+            "ext": ".jpeg",
+            "url": "https://upbeat-fish-9e996a6b3b.media.strapiapp.com/small_what_s_inside_a_black_hole_36fb5147bc.jpeg",
+            "hash": "small_what_s_inside_a_black_hole_36fb5147bc",
+            "mime": "image/jpeg",
+            "name": "small_what-s-inside-a-black-hole",
+            "path": null,
+            "size": 3.87,
+            "width": 500,
+            "height": 291,
+            "sizeInBytes": 3867
+          },
+          "medium": {
+            "ext": ".jpeg",
+            "url": "https://upbeat-fish-9e996a6b3b.media.strapiapp.com/medium_what_s_inside_a_black_hole_36fb5147bc.jpeg",
+            "hash": "medium_what_s_inside_a_black_hole_36fb5147bc",
+            "mime": "image/jpeg",
+            "name": "medium_what-s-inside-a-black-hole",
+            "path": null,
+            "size": 6.92,
+            "width": 750,
+            "height": 437,
+            "sizeInBytes": 6923
+          },
+          "thumbnail": {
+            "ext": ".jpeg",
+            "url": "https://upbeat-fish-9e996a6b3b.media.strapiapp.com/thumbnail_what_s_inside_a_black_hole_36fb5147bc.jpeg",
+            "hash": "thumbnail_what_s_inside_a_black_hole_36fb5147bc",
+            "mime": "image/jpeg",
+            "name": "thumbnail_what-s-inside-a-black-hole",
+            "path": null,
+            "size": 1.56,
+            "width": 245,
+            "height": 143,
+            "sizeInBytes": 1556
+          }
+        },
+        "hash": "what_s_inside_a_black_hole_36fb5147bc",
+        "ext": ".jpeg",
+        "mime": "image/jpeg",
+        "size": 7.5,
+        "url": "https://upbeat-fish-9e996a6b3b.media.strapiapp.com/what_s_inside_a_black_hole_36fb5147bc.jpeg",
+        "previewUrl": null,
+        "provider": "strapi-provider-upload-strapi-cloud",
+        "provider_metadata": null,
+        "createdAt": "2025-07-19T17:09:04.747Z",
+        "updatedAt": "2025-07-19T17:09:04.747Z",
+        "publishedAt": "2025-07-19T17:09:04.748Z"
+      },
+      "author": {
+        "id": 3,
+        "documentId": "nraqfubjc80bkc2m3l8r8siz",
+        "name": "Bhavesh Sharma",
+        "email": "bhaveshsharma8@gmail.com",
+        "createdAt": "2025-07-30T18:46:10.354Z",
+        "updatedAt": "2025-07-30T18:46:10.354Z",
+        "publishedAt": "2025-07-30T18:46:10.344Z"
+      },
+      "category": null,
+      "blocks": [
+        {
+          "__component": "shared.tldr",
+          "id": 2,
+          "Content": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "built a WhatsApp Wordle Bot that listens to messages in my Wordle WhatsApp group, parses everyone's daily Wordle results, calculates scores, and updates a Google Sheets leaderboard — all without using paid WhatsApp Business APIs.",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "I used Baileys, a free WebSocket-based WhatsApp Web API library, to connect my personal number. The bot scans incoming messages, extracts Wordle results, calculates scores based on attempts and emoji patterns, and logs them into Google Sheets for easy tracking of daily and all-time leaderboards.",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "No business API. No database setup. Just a nerdy bot for a nerdy group.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__component": "shared.rich-text",
+          "id": 18,
+          "body": "# Why a WhatsApp Bot\nMy quest to create a WhatsApp bot started when I wanted to gamify my nerdy Wordle WhatsApp group, where my friends and I used to share our daily Wordle scores. Yes, it's fun, but it can be more fun with daily and all-time leaderboards.\n\nNow, I have dabbled in making WhatsApp bots, but that's using paid business APIs provided by Twilio and even Meta itself. But that's too official, paid, and I would have to get a separate business account number—and I ain't going this deep for a stupid little nerd score calculator.\n\nSo I searched online in the hopes of finding an alternative, and I found one called Baileys.  \nIn Baileys' own terms:\n\n\u003E Baileys is a WebSockets-based TypeScript library for interacting with the WhatsApp Web API.\n\n## How to Make a WhatsApp Bot\n\nLike your laptop, Baileys also connects to your number by scanning a QR code. Then it saves it as a session key, so we don’t have to log in again and again.  \nIt listens to each message you get, and we can filter the messages to determine which ones are useful and which ones we have to ignore.\n\nSo I opened my laptop and spun up a new Node.js project in which I installed:\n\n``` node\nnpm install baileys\n```\n\\\n\\\nHere is how  to initialize baileys and Show Qr Code\n\n```\nimport { makeWASocket, DisconnectReason, useMultiFileAuthState } from '@whiskeysockets/baileys';\nimport qrcode from 'qrcode-terminal';\n\nasync function startWhatsAppBot() {\n    const { state, saveCreds } = await useMultiFileAuthState('auth_info_baileys');\n\n    const sock = makeWASocket({\n        auth: state\n    });\n\n    sock.ev.on('creds.update', saveCreds);\n\n    sock.ev.on('connection.update', ({ connection, lastDisconnect, qr }) =\u003E {\n        if (qr) {\n            console.log('📱 Scan this QR with WhatsApp:');\n            qrcode.generate(qr, { small: true });\n        }\n\n        if (connection === 'close') {\n            const shouldReconnect = lastDisconnect?.error?.output?.statusCode !== DisconnectReason.loggedOut;\n            console.log('🔌 Connection closed. Reconnecting:', shouldReconnect);\n            if (shouldReconnect) startWhatsAppBot();\n        } else if (connection === 'open') {\n            console.log('✅ Connected to WhatsApp!');\n        }\n    });\n}\n\nstartWhatsAppBot().catch(console.error);\n```\n\nHere's how a QR is shown in the  terminal\n\\\n![Qr code Shown in terminal](https://upbeat-fish-9e996a6b3b.media.strapiapp.com/Screenshot_2025_07_31_184332_b0e42791f4.png)\n\n\n\u003Cbr\u003E\n\n\u003Cbr\u003E\n\n\u003Cbr\u003E\n\nAfter successfully starting the bot, now I need to tackle how to only read messages from my WhatsApp nerd group and store the results somewhere.\n\nThis is the logic I came up with for parsing the Wordle result and then storing it in Google Sheets. I used Google Sheets as I wanted a non-serious, easy-to-use DB instead of committing to a whole Mongo or Postgres. Plus, it's free!\n\nBasically, my project can be summarized in 3 files:\n\n\n\u003Cbr\u003E\n\nIndex.js - Whatsapp message listener and Processing.\n```\nimport { makeWASocket, useMultiFileAuthState } from '@whiskeysockets/baileys';\nimport qrcode from 'qrcode-terminal';\nimport { WordleAnalyzer } from './wordleAnalyzer.js';\nimport { GoogleSheetsDB } from './googleSheetsDB.js';\n\nclass WordleBot {\n  constructor() {\n    this.analyzer = new WordleAnalyzer();\n    this.db = new GoogleSheetsDB();\n    this.allowedGroup = 'Wordlepaglu';\n  }\n\n  async start() {\n    const { state, saveCreds } = await useMultiFileAuthState('auth');\n    this.sock = makeWASocket({ auth: state });\n    this.sock.ev.on('creds.update', saveCreds);\n    this.sock.ev.on('messages.upsert', this.handleMessages.bind(this));\n    console.log('🤖 Bot is running...');\n  }\n\n  async handleMessages({ messages }) {\n    for (const msg of messages) {\n      const messageText = msg.message?.conversation;\n      const chatId = msg.key.remoteJid;\n      const sender = msg.pushName;\n\n      if (!messageText) return;\n      if (!this.analyzer.isWordleResult(messageText)) return;\n\n      console.log('📨 New message:', messageText);\n\n      const result = this.analyzer.parseWordleResult(messageText);\n      if (!result) {\n        console.log('❌ Failed to parse Wordle result');\n        return;\n      }\n\n      const resultWithPlayer = { ...result, player: sender };\n      console.log('📊 Parsed result:', resultWithPlayer);\n\n      await this.db.saveWordleResult(resultWithPlayer, chatId);\n      console.log('✅ Saved to Google Sheets');\n    }\n  }\n}\n\nnew WordleBot().start();\n```\n\u003Cbr\u003E\nwordleAnalyzer.js Parsing and scoring logic \n\n```\nexport class WordleAnalyzer {\n  isWordleResult(text) {\n    return /^Wordle\\s+\\d+\\s+[1-6X]\\/6/.test(text);\n  }\n\n  parseWordleResult(text) {\n    const lines = text.trim().split('\\n');\n    const match = lines[0].match(/^Wordle\\s+(\\d+)\\s+([1-6X])\\/6/);\n    if (!match) return null;\n\n    const gameNumber = parseInt(match[1]);\n    const attemptsRaw = match[2];\n    const solved = attemptsRaw !== 'X';\n    const attempts = solved ? parseInt(attemptsRaw) : 6;\n    const pattern = lines.slice(1);\n\n    const score = this.calculateScore(attempts, pattern);\n\n    return {\n      gameNumber,\n      attempts,\n      solved,\n      pattern,\n      score\n    };\n  }\n\n  calculateScore(attempts, pattern) {\n    const attemptScores = [600, 500, 400, 300, 200, 100];\n    const baseScore = attempts \u003C= 6 ? attemptScores[attempts - 1] : 0;\n\n    let emojiPoints = 0;\n    pattern.forEach(row =\u003E {\n      for (let char of row) {\n        if (char === '🟩') emojiPoints += 2;\n        else if (char === '🟨') emojiPoints += 1;\n      }\n    });\n\n    return {\n      baseScore,\n      emojiPoints,\n      totalScore: baseScore + emojiPoints\n    };\n  }\n}\n```\n\u003Cbr\u003E\ngoogleSheetDb.js-Using google sheets as database\n\n```\nimport { google } from 'googleapis';\nimport { JWT } from 'google-auth-library';\n\nexport class GoogleSheetsDB {\n  constructor() {\n    this.auth = new JWT({\n      email: process.env.GOOGLE_SERVICE_EMAIL,\n      key: process.env.GOOGLE_PRIVATE_KEY.replace(/\\\\n/g, '\\n'),\n      scopes: ['https://www.googleapis.com/auth/spreadsheets']\n    });\n    this.sheets = google.sheets({ version: 'v4', auth: this.auth });\n    this.spreadsheetId = process.env.SPREADSHEET_ID;\n  }\n\n  async saveWordleResult(result, chatId) {\n    const sheetName = chatId.split('@')[0];\n    const values = [[\n      result.player,\n      result.gameNumber,\n      result.attempts,\n      result.solved ? 'Yes' : 'No',\n      result.score.totalScore,\n      result.pattern.join(' | '),\n      new Date().toISOString()\n    ]];\n\n    await this.sheets.spreadsheets.values.append({\n      spreadsheetId: this.spreadsheetId,\n      range: `${sheetName}!A1`,\n      valueInputOption: 'USER_ENTERED',\n      requestBody: { values }\n    });\n  }\n}\n```\nend Result is when someone sends their wordle result , it parses it and gives them a score and saves the score in google sheet for further analysis\n\u003Cbr\u003E\n![Whatsapp SS of result being parsed](https://upbeat-fish-9e996a6b3b.media.strapiapp.com/Screenshot_2025_07_31_221250_77e97f454f.png)\n\u003Cbr\u003E\nIt provides Daily and Overall Leaderboard\n\n![Daily Wordle SS](https://upbeat-fish-9e996a6b3b.media.strapiapp.com/Screenshot_2025_07_31_234550_42cd4bba4a.png)\n\n## End Result\nwhen someone sends their Wordle result, it parses it, gives them a score, and saves the score in Google Sheets for further analysis.\n\n\u003ESneha - i dont like this game sybau\n"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "page": 1,
+      "pageSize": 25,
+      "pageCount": 1,
+      "total": 1
+    }
+  }
+}
