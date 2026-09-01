@@ -5,7 +5,7 @@ import { Inter } from 'next/font/google';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Your Site Title',
+  title: 'Blogs',
   description: 'Your site description',
   metadataBase: new URL('http://localhost:3000'),
   keywords: 'blog, articles, insights, next.js, strapi, typescript',
